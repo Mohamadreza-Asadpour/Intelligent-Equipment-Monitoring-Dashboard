@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>VIRELIA — دوقلوی دیجیتال کارخانه</title>
+    <link
+      rel="canonical"
+      href="https://mmd-ai.com/projects/virelia-dashboard/index.html"
+    />
+    <meta
+      name="description"
+      content="نمونه‌کار طراحی و توسعه توسط محمدرضا اسدپور: داشبورد دوقلوی دیجیتال VIRELIA برای پایش لحظه‌ای تجهیزات و خطوط تولید کارخانه."
+    />
+    <meta name="author" content="Mohammadreza Asadpour" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VIRELIA — دوقلوی دیجیتال کارخانه" />
+    <meta
+      property="og:description"
+      content="نمونه‌کار طراحی و توسعه توسط محمدرضا اسدپور: داشبورد دوقلوی دیجیتال VIRELIA برای پایش لحظه‌ای تجهیزات و خطوط تولید کارخانه."
+    />
+    <meta
+      property="og:url"
+      content="https://mmd-ai.com/projects/virelia-dashboard/index.html"
+    />
+    <meta
+      property="og:image"
+      content="https://mmd-ai.com/assets/images/sherkat.webp"
+    />
+    <meta property="og:site_name" content="Mohammadreza Asadpour" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a
+      class="mmd-home-badge"
+      href="../../index-fa.html"
+      title="بازگشت به وب‌سایت محمدرضا اسدپور"
+      ><span aria-hidden="true">&rarr;</span><span>Home</span></a
+    >
+    <div id="app">
+      <div id="floorplanWrap">
+        <svg
+          id="floorplan"
+          viewBox="0 0 940 780"
+          preserveAspectRatio="xMidYMid meet"
+        >
+          <defs>
+            <pattern
+              id="gridMinor"
+              width="32"
+              height="32"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M32 0H0V32"
+                fill="none"
+                stroke="rgba(0,225,255,0.045)"
+                stroke-width="1"
+              />
+            </pattern>
+            <pattern
+              id="gridMajor"
+              width="128"
+              height="128"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M128 0H0V128"
+                fill="none"
+                stroke="rgba(0,225,255,0.09)"
+                stroke-width="1"
+              />
+            </pattern>
+            <linearGradient id="sweepGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#00E1FF" stop-opacity="0" />
+              <stop offset="100%" stop-color="#00E1FF" stop-opacity="0.16" />
+            </linearGradient>
+            <radialGradient id="poolGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00E1FF" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="#00E1FF" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <rect
+            id="gridRectMinor"
+            x="40"
+            y="28"
+            width="860"
+            height="724"
+            fill="url(#gridMinor)"
+          />
+          <rect
+            id="gridRectMajor"
+            x="40"
+            y="28"
+            width="860"
+            height="724"
+            fill="url(#gridMajor)"
+          />
+          <circle id="poolGlow" r="230" fill="url(#poolGrad)" />
+          <rect class="frame-rect" x="40" y="28" width="860" height="724" />
+
+          <!-- corner registration marks -->
+          <g class="corner-mark">
+            <line x1="22" y1="28" x2="40" y2="28" />
+            <line x1="40" y1="10" x2="40" y2="28" />
+            <line x1="918" y1="28" x2="900" y2="28" />
+            <line x1="900" y1="10" x2="900" y2="28" />
+            <line x1="22" y1="752" x2="40" y2="752" />
+            <line x1="40" y1="770" x2="40" y2="752" />
+            <line x1="918" y1="752" x2="900" y2="752" />
+            <line x1="900" y1="770" x2="900" y2="752" />
+          </g>
+
+          <!-- dimension lines -->
+          <g>
+            <line class="dim-line" x1="40" y1="774" x2="900" y2="774" />
+            <line class="dim-tick" x1="40" y1="769" x2="40" y2="779" />
+            <line class="dim-tick" x1="900" y1="769" x2="900" y2="779" />
+            <text
+              class="blueprint-label"
+              x="470"
+              y="774"
+              text-anchor="middle"
+              dy="14"
+            >
+              عرض سالن — ۴۶.۴ متر
+            </text>
+
+            <line class="dim-line" x1="924" y1="28" x2="924" y2="752" />
+            <line class="dim-tick" x1="919" y1="28" x2="929" y2="28" />
+            <line class="dim-tick" x1="919" y1="752" x2="929" y2="752" />
+            <text
+              class="blueprint-label"
+              x="924"
+              y="390"
+              text-anchor="middle"
+              transform="rotate(90 924 390)"
+            >
+              عمق سالن — ۳۸.۲ متر
+            </text>
+          </g>
+
+          <!-- title block annotations -->
+          <text class="blueprint-label accent" x="52" y="20"></text>
+          <text class="blueprint-label" x="888" y="20" text-anchor="end"></text>
+          <text class="blueprint-label" x="52" y="740"></text>
+          <text
+            class="blueprint-label"
+            x="888"
+            y="740"
+            text-anchor="end"
+          ></text>
+
+          <g id="axisLabels"></g>
+          <path id="sweep" class="sweep-rotor"></path>
+          <g id="traces"></g>
+
+          <g id="hubGroup">
+            <circle class="hub-ring hub-ring-1" r="20" />
+            <circle class="hub-ring hub-ring-2" r="20" />
+            <circle class="hub-ring hub-ring-3" r="20" />
+            <polygon
+              class="hub-pad"
+              points="0,-20 17,-10 17,10 0,20 -17,10 -17,-10"
+            />
+            <circle class="hub-core" r="6" />
+            <text class="hub-label" y="46">هسته کنترل VIRELIA</text>
+          </g>
+
+          <g id="nodes"></g>
+        </svg>
+      </div>
+
+      <div id="mobileFeed"></div>
+
+      <div id="grain"></div>
+      <div id="vignette"></div>
+
+      <div id="boot">
+        <div class="boot-mark">
+          <svg viewBox="0 0 100 100">
+            <polygon
+              class="ring"
+              points="50,6 88,28 88,72 50,94 12,72 12,28"
+              fill="none"
+              stroke="#00E1FF"
+              stroke-width="1.4"
+              opacity="0.55"
+            />
+            <polygon
+              class="ring2"
+              points="50,20 76,35 76,65 50,80 24,65 24,35"
+              fill="none"
+              stroke="#7B61FF"
+              stroke-width="1.4"
+              opacity="0.7"
+            />
+            <circle cx="50" cy="50" r="6" fill="#00E1FF" />
+          </svg>
+        </div>
+        <div class="boot-brand">
+          <div class="name">V I R E L I A</div>
+          <div class="tag">نقشه فنی زنده سالن</div>
+        </div>
+        <div class="boot-bar"><div class="fill" id="bootFill"></div></div>
+        <div class="boot-log" id="bootLog">در حال آماده‌سازی…</div>
+      </div>
+
+      <header class="topbar">
+        <div class="brand">
+          <span class="eyebrow"><span class="live"></span>LIVE</span>
+          <h1>پایش لحظه‌ای تجهیزات</h1>
+        </div>
+        <div class="stats" id="stats"></div>
+      </header>
+
+      <div class="legend">
+        <div class="item">
+          <span class="sw" style="color: #33f0ac; background: #33f0ac"></span>
+          سالم
+        </div>
+        <div class="item">
+          <span class="sw" style="color: #ffb93e; background: #ffb93e"></span>
+          نیاز به بررسی
+        </div>
+        <div class="item">
+          <span class="sw" style="color: #ff4569; background: #ff4569"></span>
+          بحرانی
+        </div>
+      </div>
+
+      <aside id="panel">
+        <div class="grip"></div>
+        <div class="close" id="panelClose">✕</div>
+        <div id="panelContent"></div>
+      </aside>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
